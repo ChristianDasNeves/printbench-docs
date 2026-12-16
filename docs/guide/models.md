@@ -18,7 +18,7 @@ Open any model from the grid, search results or the command menu.
 
 Use the thumbnail gallery to choose what to inspect. Select a printable file to open it in the interactive 3D viewer. Select project artwork or a print photo to see it as an image. When you return to a part, the viewer restores its camera position. Share links show printable parts and project artwork and keep private print photos private.
 
-![A multi-part model with a thumbnail gallery and interactive 3D preview](/images/guide/model-gallery.png)
+![A model with several files, and a thumbnail gallery to choose between them](/images/guide/model-gallery.png)
 
 The 3D viewer loads meshes up to a size limit (an admin setting; see [Instance Settings](/admin/settings)). Bigger models show their thumbnail instead, with the option to load anyway.
 

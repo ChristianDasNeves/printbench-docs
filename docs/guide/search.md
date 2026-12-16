@@ -2,7 +2,7 @@
 
 Search is a weighted Postgres full-text index with trigram matching for typos. There is no separate search service to run or keep in sync.
 
-![Search results for "dragon" with the filter panel on the left](/images/guide/search.png)
+![Search results for "vase" with the filter panel on the left](/images/guide/search.png)
 
 Open **Search** from the sidebar, or press `⌘ K` / `Ctrl K` anywhere for the quick command menu.
 
@@ -10,18 +10,18 @@ Open **Search** from the sidebar, or press `⌘ K` / `Ctrl K` anywhere for the q
 
 A query matches against a model's name, its filenames, tags, creator and notes. Filenames are split on punctuation first, so a model containing `presupported/dragon_body.stl` is found by searching `presupported`, `dragon` or `body`.
 
-![A misspelled query, "draggon", still finding the dragon models](/images/guide/search-typo.png)
+![A misspelled query, "vasse", still finding the vases](/images/guide/search-typo.png)
 
 - **Accents are ignored**: `pokemon` finds _Pokémon_.
 - **Stemming works**: `game` finds _games_.
-- **Typos are tolerated**: `draggon`, `dragn` and `minature` all find what you meant.
+- **Typos are tolerated**: `vasse`, `draggon` and `minature` all find what you meant.
 - **Transposed letters are the exception**: `dargon` won't match _dragon_. See [Search Internals](/concepts/search) for why.
 
 ## Filters
 
 Narrow results with the facet panel. Every facet shows a count so you can see what a filter will do before you click it.
 
-![Search narrowed by the organiser tag using the facet panel](/images/guide/search-filters.png)
+![Search narrowed by the desk tag using the facet panel](/images/guide/search-filters.png)
 
 | Filter            | What it does                                                            |
 | ----------------- | ----------------------------------------------------------------------- |

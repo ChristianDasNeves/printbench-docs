@@ -8,7 +8,7 @@ If no library accepts uploads, the page says so. Libraries pointed at "files I a
 
 ## Upload local files
 
-![The Upload page with the model-site import form and the local drop zone](/images/guide/upload.png)
+![The Upload page with the local drop zone and the model-site import form](/images/guide/upload.png)
 
 1. Choose a target library.
 2. **Drop files or folders** onto the drop zone, or press **Choose a folder**.
