@@ -50,6 +50,7 @@ A scope only lets a token try: the owner's role still decides (see [Tokens & Sco
 | `GET`    | `/models`                    | `model:read`   | List models                                |
 | `GET`    | `/models/{publicId}`         | `model:read`   | Get a model with its files, tags and links |
 | `PATCH`  | `/models/{publicId}`         | `model:write`  | Change a model's details                   |
+| `POST`   | `/models/{publicId}/move` ¹  | `model:write`  | Queue a move to another writable library   |
 | `DELETE` | `/models/{publicId}`         | `model:delete` | Remove a model                             |
 | `GET`    | `/models/{publicId}/files`   | `model:read`   | List a model's files                       |
 | `GET`    | `/models/{publicId}/archive` | `model:read`   | Download a whole model as a ZIP            |

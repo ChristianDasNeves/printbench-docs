@@ -46,10 +46,14 @@ Optionally, a **local** library can also be watched live, so changes appear with
 
 | Time         | Job                                                                                                                                                                                                |
 | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Every 15 min | Maintenance sweep, re-queues anything left pending, so a missing thumbnail heals itself.                                                                                                           |
+| Every 15 min | Maintenance sweep, recovers interrupted scans and re-queues pending work such as missing thumbnails.                                                                                               |
 | Every 5 min  | Library schedule sweep.                                                                                                                                                                            |
 | 03:20        | Health pass, finding problems that appear without a scan. See [Library Health](/admin/health).                                                                                                     |
 | 03:45        | Archive sweep, the only scheduled job that deletes anything. It removes models that have been missing longer than the grace period, and refuses to touch a library where _every_ model is missing. |
+
+## Interrupted scans
+
+If a worker exits during a scan, the maintenance sweep marks the scan as failed once its database lock has been released, including on libraries with scheduled scanning turned off. The scan history keeps the original start time, counters and diagnostics.
 
 ## When a scan aborts
 
