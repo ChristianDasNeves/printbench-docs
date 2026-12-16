@@ -108,6 +108,33 @@ CI installs Chromium and runs this suite after the unit/integration tests and
 web build. Failure screenshots are kept as a `smoke-failures` Actions artifact
 for seven days. `npm run check` does not launch the browser suite.
 
+### Documentation screenshots
+
+`npm run screenshots` starts the production web build and a worker, scans a copy
+of `demo-library`, adds sample collections, prints and queue entries, and writes
+images to `docs-screenshots/` under the paths the docs site uses. It needs the
+same things as the smoke suite: an empty, migrated database, a web build, and
+ports 3000 and 3001 free. Use a fresh database for every run.
+
+```bash
+npm run build -w @pb/web
+DATABASE_URL=postgres://... npm run screenshots
+```
+
+To cover another screen, add it to `scripts/screenshots/shots.ts`, and any data
+it needs to `seed.ts` or `fixtures.ts`. Two runs of the same code can differ in a
+few anti-aliased pixels, which the comparison ignores.
+
+On a pull request that touches the app, the `Screenshots` workflow captures both
+the base branch and the change, and comments with the screens that differ. The
+before and after images are attached to the run as `screenshot-changes`, and
+every screen as the change renders it as `screenshots`. It does
+not block merging. To compare two captures yourself:
+
+```bash
+npx tsx scripts/screenshots/compare.mts <before> <after> <report>
+```
+
 ### The verify scripts
 
 These drive a running dev server end to end, creating throwaway accounts and

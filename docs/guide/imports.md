@@ -4,7 +4,7 @@ PrintBench can pull a model, files plus details, straight from **MakerWorld**, *
 
 ## Import by link
 
-![The import form on the Upload page, showing connection status for each provider](/images/guide/upload.png)
+![The Upload page, with the drop zone above the form for importing a model link](/images/guide/upload.png)
 
 1. Go to **Upload**.
 2. Choose a **writable library** (an upload library).
