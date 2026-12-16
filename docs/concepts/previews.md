@@ -49,7 +49,7 @@ Cards describe the **printable file format** (STL, 3MF…) independently of the 
 
 ## The interactive viewer
 
-The model page can switch from the thumbnail to a live 3D view. It fetches the mesh with `fetch()` and parses it in a Web Worker. It loads meshes up to the **viewer size limit** (default 150 MB; see [Instance Settings](/admin/settings)); larger ones show the thumbnail with the option to load anyway. Switching retains the loaded model and camera, and pauses rendering while the thumbnail is shown.
+The model page gallery can open individual printable parts in 3D. The viewer fetches the selected mesh and parses it in a Web Worker. When you switch parts, PrintBench releases the previous viewer and saves its camera position for when you return. Meshes above the **viewer size limit** (default 150 MB, see [Instance Settings](/admin/settings)) offer a button to load them.
 
 For S3 libraries the viewer needs a CORS rule on the bucket; downloads and thumbnails don't. See [S3 & Compatible Storage](/deploy/s3#step-3-cors-for-the-3d-viewer).
 

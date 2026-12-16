@@ -4,6 +4,10 @@ A **model** is the unit PrintBench works in: usually one folder of files for one
 
 ![The Models page: a grid of cards with thumbnails, file counts, sizes and dimensions](/images/guide/models-grid.png)
 
+## Select several models
+
+On the Models page, use the selection controls to pick individual models or choose **Select page**. Depending on your role, you can move the selection to another writable library, add it to or remove it from a collection, mark it as liked, or remove it from the index while keeping its files. A move is queued. Follow its progress in **Background activity**.
+
 ## The model page
 
 Open any model from the grid, search results or the command menu.
@@ -12,9 +16,9 @@ Open any model from the grid, search results or the command menu.
 
 ### Preview
 
-The preview defaults to the **thumbnail**. When both exist, **Thumbnail** and **3D model** controls switch between the thumbnail and an interactive viewer. Switching keeps the loaded model and camera, and pauses rendering while the thumbnail is showing.
+Use the thumbnail gallery to choose what to inspect. Select a printable file to open it in the interactive 3D viewer. Select project artwork or a print photo to see it as an image. When you return to a part, the viewer restores its camera position. Share links show printable parts and project artwork and keep private print photos private.
 
-![The interactive 3D viewer on a model page](/images/guide/model-viewer.png)
+![A multi-part model with a thumbnail gallery and interactive 3D preview](/images/guide/model-gallery.png)
 
 The 3D viewer loads meshes up to a size limit (an admin setting; see [Instance Settings](/admin/settings)). Bigger models show their thumbnail instead, with the option to load anyway.
 
