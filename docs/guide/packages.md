@@ -43,6 +43,8 @@ The package sidecar uses the same versioned JSON fields as a model sidecar:
 
 Files inside child model directories stay attached to their own models and are **not** duplicated into the package.
 
+Move and Remove actions work on the individual child models, not on a package as a whole. Removing a library with **Move models and remove** moves its packages and their files along with the rest.
+
 ## Package vs model sidecar
 
 The two sidecars do opposite things on purpose:
