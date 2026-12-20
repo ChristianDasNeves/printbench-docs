@@ -8,7 +8,7 @@ Open **Account settings → API tokens**:
 
 1. **Name it** after what will use it, such as _Home Assistant_ or _Print farm dashboard_. The name is how you will recognise it later.
 2. **Choose when it expires**: 30 days, 90 days or 1 year. _Never_ is offered only if an admin allows it. Choices longer than the instance's limit are hidden.
-3. **Choose its scopes.** Start from a preset and adjust it:
+3. **Choose its scopes.** Scopes are grouped by resource, such as **Models** and **Libraries**. Start from a preset and adjust individual scopes within each group:
    - **Read only**: every `:read` scope your role can use.
    - **Browser clipper**: `library:read` and `model:upload`, enough for the [browser clipper](/guide/imports#use-the-browser-clipper).
    - **Full access (as me)**: everything your role can use.
