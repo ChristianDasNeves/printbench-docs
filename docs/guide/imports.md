@@ -69,6 +69,8 @@ Public metadata is available without a session; **resolving download links requi
 
 PrintBench uses only the App Token, not the Client ID or Secret, and performs no OAuth login. **Remove API token** disconnects your own account.
 
+If PrintBench reports that Thingiverse blocked the import with a browser check, try again later. You can also open the model on Thingiverse, download its files in your browser, and [upload them to PrintBench](/guide/uploading).
+
 ### Printables
 
 Public free models need no cookie or token. Paid or private content isn't supported.
