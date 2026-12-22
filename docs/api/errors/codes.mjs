@@ -23,7 +23,7 @@ export const codes = [
     status: 401,
     title: "Token expired",
     meaning: "The token reached its expiry date.",
-    fix: "Make a new token in **Account settings → API tokens** and put it in place of the old one.",
+    fix: "Make a new token in **Manage → API** and put it in place of the old one.",
   },
   {
     code: "token_revoked",

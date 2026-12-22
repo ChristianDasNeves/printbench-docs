@@ -27,7 +27,7 @@ Credentials are per user, encrypted at rest and never shown again after saving. 
 
 ## API tokens
 
-**Account settings → API tokens** makes tokens that let scripts and other apps, such as Home Assistant or a print-farm dashboard, use PrintBench as you. Each token carries scopes that limit what it may do, and can never do more than your role allows. A token is shown once, when it is made. Select **Copy token** and look for the confirmation beside the button. If copying fails, select and copy the token manually. Revoke a token here when you stop using it. See [Tokens & Scopes](/api/tokens).
+**Manage → API** in the sidebar makes tokens that let scripts and other apps, such as Home Assistant or a print-farm dashboard, use PrintBench as you. Each token carries scopes that limit what it may do, and can never do more than your role allows. A token is shown once, when it is made. Select **Copy token** and look for the confirmation beside the button. If copying fails, select and copy the token manually. Revoke it there when you stop using it. See [Tokens & Scopes](/api/tokens).
 
 ## Help and documentation
 

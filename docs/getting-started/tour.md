@@ -29,7 +29,7 @@ See [Tags, Creators & Collections](/guide/organising).
 
 ### Manage
 
-Only admins see this section.
+Admins see this whole section. Everyone else sees only **API**.
 
 | Item                | What it is                                                                                                                                            |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -38,14 +38,14 @@ Only admins see this section.
 | **Printers**        | Connect OctoPrint, Moonraker or PrusaLink, Bambu Cloud status, or Blink cameras. See [Printers](/admin/printers) and [Blink Cameras](/admin/cameras). |
 | **Diagnostics**     | Library health, the audit trail, application logs and debug info. See [Library Health](/admin/health).                                                |
 | **Users**           | Invitations, roles, password resets. See [Users & Roles](/admin/users).                                                                               |
-| **API**             | Every API token on the instance. See [Tokens & Scopes](/api/tokens#for-admins).                                                                       |
+| **API**             | Make and revoke your API tokens; admins see everyone's. See [Tokens & Scopes](/api/tokens).                                                           |
 | **Webhooks**        | Send events to other services. See [Webhooks](/api/webhooks).                                                                                         |
 | **Backup**          | Download, schedule and restore backups. See [Backups & Restore](/deploy/backups).                                                                     |
 | **System settings** | Instance-wide options. See [Instance Settings](/admin/settings).                                                                                      |
 
 ## The account menu
 
-Your name at the foot of the sidebar opens the account menu: **Account settings** (your password, API tokens and, for members and admins, model-site connections; see [Your Account](/guide/account)), **Help and documentation** (this site, in a new tab), the light and dark **Theme** switch, **Sign out**, and the version your instance is running. Quote that version when you report a problem.
+Your name at the foot of the sidebar opens the account menu: **Account settings** (your password and, for members and admins, model-site connections; see [Your Account](/guide/account)), **Help and documentation** (this site, in a new tab), the light and dark **Theme** switch, **Sign out**, and the version your instance is running. Quote that version when you report a problem.
 
 ## The command menu
 

@@ -13,6 +13,7 @@ Authorisation lives in one place: a `can(user, action)` function used by both th
 | `like:toggle`           | Like models (private)                                                                                     |   ✅   |   ✅   |  ✅   |
 | `list:manage`           | Manage your _own_ lists                                                                                   |   ✅   |   ✅   |  ✅   |
 | `request:create`        | Raise [print queue](/guide/print-queue) requests                                                          |   ✅   |   ✅   |  ✅   |
+| `token:manage`          | Make and revoke your _own_ [API tokens](/api/tokens)                                                      |   ✅   |   ✅   |  ✅   |
 | `model:create`          | Create models                                                                                             |        |   ✅   |  ✅   |
 | `model:edit`            | Edit name, notes, creator, licence, tags; share; move                                                     |        |   ✅   |  ✅   |
 | `model:delete`          | Remove from library; delete files                                                                         |        |   ✅   |  ✅   |
@@ -33,7 +34,7 @@ Authorisation lives in one place: a `can(user, action)` function used by both th
 | `printhost:view-status` | See [Bambu printer status](/guide/slicers-and-printers#following-a-bambu-print) on the Dashboard          |        |   ✅   |  ✅   |
 | `library:manage`        | Add, edit, delete, schedule libraries; S3 connections; force or deep scans; restore sidecars; health page |        |        |  ✅   |
 | `printhost:manage`      | Add and edit printers; connect [Bambu Cloud status](/admin/printers#bambu-cloud-status)                   |        |        |  ✅   |
-| `user:manage`           | Invite, create, suspend, delete, reset passwords                                                          |        |        |  ✅   |
+| `user:manage`           | Invite, create, suspend, delete, reset passwords; see and revoke anyone's API tokens                      |        |        |  ✅   |
 | `settings:manage`       | [Instance settings](/admin/settings)                                                                      |        |        |  ✅   |
 | `diagnostics:view`      | Audit trail, application logs and debug info                                                              |        |        |  ✅   |
 | `instance:backup`       | Download, schedule and restore [backups](/deploy/backups)                                                 |        |        |  ✅   |
@@ -60,7 +61,8 @@ Admins can manage anyone's lists, notes and photos; everyone else only their own
 | Upload                          | `file:upload`      |
 | Libraries, Storage, Diagnostics | `library:manage`   |
 | Printers                        | `printhost:manage` |
-| Users, API                      | `user:manage`      |
+| API                             | `token:manage`     |
+| Users                           | `user:manage`      |
 | Webhooks                        | `webhook:manage`   |
 | Backup                          | `instance:backup`  |
 | System settings                 | `settings:manage`  |
