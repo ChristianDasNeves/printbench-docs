@@ -11,8 +11,15 @@ If no library accepts uploads, the page says so. Libraries pointed at "files I a
 ![The Upload page with the local drop zone and the model-site import form](/images/guide/upload.png)
 
 1. Choose a target library.
-2. **Drop files or folders** onto the drop zone, or press **Choose a folder**.
-3. Watch the progress; the models appear once the worker has indexed them.
+2. Optionally fill in **Model details**.
+3. **Drop files or folders** onto the drop zone, or press **Choose a folder**.
+4. Press **Upload** and watch the progress. The models appear once the worker has indexed them.
+
+### Model details
+
+Choose an existing creator, collection or tag from the suggestions, or type a new name. Use **Add** or Enter to include more than one collection or tag. The last name in each field is included even if you go straight to **Upload** or **Import model**.
+
+These choices apply to every model in the batch, including models extracted from ZIP files. Upload separate batches if models have different creators. A selected creator overrides the designer from a 3MF or model site. Leave **Creator** blank to keep the imported attribution. Tags and collections are added to the model’s existing ones.
 
 ### What makes uploads robust
 

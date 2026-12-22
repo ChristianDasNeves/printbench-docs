@@ -8,7 +8,8 @@ PrintBench can pull a model, files plus details, straight from **MakerWorld**, *
 
 1. Go to **Upload**.
 2. Choose a **writable library** (an upload library).
-3. Paste a model-page URL into the import form.
+3. Optionally choose a creator, collections and tags in [Model details](/guide/uploading#model-details).
+4. Paste a model-page URL and press **Import model**.
 
 PrintBench detects the provider from the URL and follows the background import. The form shows progress and links to the indexed model when it completes.
 
@@ -20,7 +21,7 @@ PrintBench detects the provider from the URL and follows the background import. 
 
 An import brings in the title, creator, description, tags, licence, cover image, a source link and the supported STL / 3MF / OBJ / PLY files. Downloaded files go into a dedicated model folder and are indexed through the normal scanner. Where the library allows sidecar writes, details and source links are also written to a [sidecar](/concepts/sidecars).
 
-Repeating the same link in the same library follows the existing import; failed imports can be retried. **Files in an existing model are never overwritten** by an import.
+To change details on a previously imported model, edit it on its model page. Repeating the same link with empty fields follows the existing import; failed imports can be retried. **Files in an existing model are never overwritten** by an import.
 
 ## Use the browser clipper
 
