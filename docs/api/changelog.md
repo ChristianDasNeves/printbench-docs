@@ -2,6 +2,15 @@
 
 What changed in `/api/v1`, release by release. Within v1 changes only add (see [What it promises](/api/#what-it-promises)), so nothing here should break a working client. Deprecations are listed with the date they end.
 
+## Unreleased
+
+- **Queue references.** Every request has a `reference`, such as `PB-001`. The prefix is `queueReferencePrefix` in the admin settings. Queue webhooks include the reference too.
+- **New queue statuses.** `failed` and `reprint` join `requested`, `printing`, `done` and `cancelled`. Both count as open. A client that asks for `status=requested,printing` will not see them until it adds them.
+- **People.** `GET /queue/requesters` lists everyone who has asked for a print. Requests include `requesterId`, which is null once that person is removed.
+- **Printers.** `GET /queue/printers` lists the printers a request can be assigned to, including Bambu ones. Requests include `printer`, and accept `printerId` when created or changed. This only records the assignment; no file is sent.
+- **Queue filters.** `GET /queue` accepts `q`, `requesterId`, `printerId` and `due` (`overdue` or `soon`).
+- **Queue counts.** `GET /queue/stats` adds `open`, `failed`, `reprint` and `dueSoon`.
+
 ## v0.14.0
 
 - **Camera snapshot retention.** Admin settings include `cameraSnapshotRetentionDays`, the number of days to keep unattached camera jobs. It defaults to 14 days and accepts values from 1 to 365. Snapshots attached to print history are kept with the print.

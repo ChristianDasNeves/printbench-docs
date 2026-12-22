@@ -72,7 +72,7 @@ A print entry has its own **notes** field, for the settings and observations tha
 
 ## From the print queue
 
-Marking a **linked** [print queue](/guide/print-queue) request as _printed_ records an entry in the history automatically, so a model printed off the back of a request doesn't go on reporting "never printed". Reopening the request withdraws that entry again, unless somebody has since rated or weighed it, in which case it has been adopted as a real record and is left alone. A request with no model linked logs nothing.
+Marking a **linked** [print queue](/guide/print-queue) request as _printed_ records an entry in the history automatically, so a model printed off the back of a request doesn't go on reporting "never printed". Marking it _failed_ records a failed print. Moving the request back to _pending_ withdraws the entry again, unless somebody has since rated or weighed it, in which case it has been adopted as a real record and is left alone. Moving it to _re-print_ keeps the entry. A request with no model linked logs nothing.
 
 ## Using inventory spools
 

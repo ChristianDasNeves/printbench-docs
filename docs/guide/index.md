@@ -25,7 +25,7 @@ Not sure what a screen is for? Start with [A Tour of PrintBench](/getting-starte
 
 - [Filament Library](/guide/filaments): manage spools, remaining weight and print consumption, and add spools from the built-in filament catalogue.
 
-- [Print Queue](/guide/print-queue): requests for things to print, one per line.
+- [Print Queue](/guide/print-queue): requests for things to print, who asked, and which printer they are on.
 - [Print History](/guide/print-history): log what you printed, on what, and how it went.
 - [Slicers & Printers](/guide/slicers-and-printers): **Open in…** your slicer and **Send** sliced files to a printer.
 
