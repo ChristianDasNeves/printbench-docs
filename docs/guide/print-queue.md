@@ -36,7 +36,7 @@ Choose **New request**, then say what needs printing:
 
 ![Requesting something that is not in the library yet](/images/guide/queue-add.png)
 
-Either way you can add **notes**, a **quantity**, who it was **requested by**, the day it is **needed by**, a **priority**, a **material** and a **colour**. Members can also choose the **printer** now, if one is set up.
+Either way you can add **notes**, a **quantity**, who it was **requested by**, the day it is **needed by**, a **priority**, a **material** and a **colour**. Members can also choose the **printer** now, if any have been added.
 
 You can also start from a model's own page with **Add to print queue**.
 
@@ -77,7 +77,7 @@ Members and admins can look after the list under **Manage → People**. It is in
 
 ## Printers
 
-If you have a [printer set up](/admin/printers), or [follow a Bambu printer](/guide/slicers-and-printers#following-a-bambu-print), requests can be assigned to it. Choose one from the list on the request. If none is chosen, **Start** asks which printer it is going on. You can also start without assigning one.
+Requests can be assigned to any printer in [your list](/admin/printers), whether or not it is connected to PrintBench. Choose one from the list on the request. If none is chosen, **Start** asks which printer it is going on. You can also start without assigning one.
 
 ![Start asks which printer the request is going on](/images/guide/queue-start.png)
 
@@ -85,7 +85,7 @@ If you have a [printer set up](/admin/printers), or [follow a Bambu printer](/gu
 Assigning a printer records where a request is being printed. It does not send a file or start the machine. See [Slicers & Printers](/guide/slicers-and-printers) for sending files.
 :::
 
-If a printer is later removed from PrintBench, its requests keep its name.
+If a printer is renamed, its requests show the new name. If it is removed, they keep the old one.
 
 ## Status
 

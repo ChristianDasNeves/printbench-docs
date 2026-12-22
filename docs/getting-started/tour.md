@@ -31,18 +31,18 @@ See [Tags, Creators & Collections](/guide/organising).
 
 Members see only **People** here. Everything else is for admins.
 
-| Item                | What it is                                                                                                                                            |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Libraries**       | Add libraries, scan, schedule and restore removed models. See [Libraries](/admin/libraries).                                                          |
-| **Storage**         | S3 connections shared by libraries. See [Storage](/admin/storage).                                                                                    |
-| **Printers**        | Connect OctoPrint, Moonraker or PrusaLink, Bambu Cloud status, or Blink cameras. See [Printers](/admin/printers) and [Blink Cameras](/admin/cameras). |
-| **Diagnostics**     | Library health, the audit trail, application logs and debug info. See [Library Health](/admin/health).                                                |
-| **People**          | Everyone who asks for prints. See [Managing people](/guide/print-queue#managing-people).                                                              |
-| **Users**           | Invitations, roles, password resets. See [Users & Roles](/admin/users).                                                                               |
-| **API**             | Every API token on the instance. See [Tokens & Scopes](/api/tokens#for-admins).                                                                       |
-| **Webhooks**        | Send events to other services. See [Webhooks](/api/webhooks).                                                                                         |
-| **Backup**          | Download, schedule and restore backups. See [Backups & Restore](/deploy/backups).                                                                     |
-| **System settings** | Instance-wide options. See [Instance Settings](/admin/settings).                                                                                      |
+| Item                | What it is                                                                                                                                                                                  |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Libraries**       | Add libraries, scan, schedule and restore removed models. See [Libraries](/admin/libraries).                                                                                                |
+| **Storage**         | S3 connections shared by libraries. See [Storage](/admin/storage).                                                                                                                          |
+| **Printers**        | List the printers you own. Optionally connect OctoPrint, Moonraker or PrusaLink, Bambu Cloud status, or Blink cameras. See [Printers](/admin/printers) and [Blink Cameras](/admin/cameras). |
+| **Diagnostics**     | Library health, the audit trail, application logs and debug info. See [Library Health](/admin/health).                                                                                      |
+| **People**          | Everyone who asks for prints. See [Managing people](/guide/print-queue#managing-people).                                                                                                    |
+| **Users**           | Invitations, roles, password resets. See [Users & Roles](/admin/users).                                                                                                                     |
+| **API**             | Every API token on the instance. See [Tokens & Scopes](/api/tokens#for-admins).                                                                                                             |
+| **Webhooks**        | Send events to other services. See [Webhooks](/api/webhooks).                                                                                                                               |
+| **Backup**          | Download, schedule and restore backups. See [Backups & Restore](/deploy/backups).                                                                                                           |
+| **System settings** | Instance-wide options. See [Instance Settings](/admin/settings).                                                                                                                            |
 
 ## The account menu
 

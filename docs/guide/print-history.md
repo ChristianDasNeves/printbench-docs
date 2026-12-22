@@ -14,7 +14,7 @@ On any model page, open **Print history** and add an entry. Every field is optio
 | --------------------------------------- | ----------------------------------------------------------------------------------------------------- |
 | **Outcome**                             | Success, failed, partial, or _Still printing_.                                                        |
 | **File printed**                        | Pick which file. For a `.gcode` file, this **fills the settings in** for you by reading its metadata. |
-| **Printer**                             | e.g. _Bambu P1S_.                                                                                     |
+| **Printer**                             | One of [your printers](/admin/printers), or any other name.                                           |
 | **Material**                            | e.g. _PLA_.                                                                                           |
 | **Filament colour**                     | Optional colour swatch (hex).                                                                         |
 | **Layer height / Nozzle / Nozzle type** | Millimetres, and the nozzle kind.                                                                     |
@@ -59,6 +59,8 @@ Pictures that nobody attaches to a print are deleted after 14 days, unless an ad
 | **Successes**      | Successful prints.         |
 | **Failures**       | Failed and partial prints. |
 | **Still printing** | Prints in progress.        |
+
+To see one printer's prints, select its count of logged prints on the [Printers](/admin/printers) page (admin only).
 
 Search also has a **Never printed** facet, to find models you own but haven't tried. See [Search & Filters](/guide/search).
 

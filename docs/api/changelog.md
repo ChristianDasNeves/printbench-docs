@@ -7,7 +7,10 @@ What changed in `/api/v1`, release by release. Within v1 changes only add (see [
 - **Queue references.** Every request has a `reference`, such as `PB-001`. The prefix is `queueReferencePrefix` in the admin settings. Queue webhooks include the reference too.
 - **New queue statuses.** `failed` and `reprint` join `requested`, `printing`, `done` and `cancelled`. Both count as open. A client that asks for `status=requested,printing` will not see them until it adds them.
 - **People.** `GET /queue/requesters` lists everyone who has asked for a print. Requests include `requesterId`, which is null once that person is removed.
-- **Printers.** `GET /queue/printers` lists the printers a request can be assigned to, including Bambu ones. Requests include `printer`, and accept `printerId` when created or changed. This only records the assignment; no file is sent.
+- **Printers.** `GET /queue/printers` lists the printers a request can be assigned to: the same ones as `GET /printers`, for tokens with only `queue:read`. Requests include `printer`, and accept `printerId` when created or changed. This only records the assignment; no file is sent.
+- **Every printer you own.** `GET /printers` now includes printers with no connection and those followed through Bambu Cloud. Each printer has a `manufacturer`, a `model` and a `kind`: `network`, `bambu` or `reference`. Only `network` printers take files; the others have an empty `acceptedExtensions` and a `protocol` of `none`.
+- **Printer status.** `GET /printers/{id}/status` answers for a `bambu` printer with its latest report, and with 409 for a `reference` one.
+- **Prints and printers.** Prints include `printerId`, and accept it when logged or changed. `GET /prints` can filter by it. A `printerName` that matches a printer is linked to it.
 - **Queue filters.** `GET /queue` accepts `q`, `requesterId`, `printerId` and `due` (`overdue` or `soon`).
 - **Queue counts.** `GET /queue/stats` adds `open`, `failed`, `reprint` and `dueSoon`.
 
