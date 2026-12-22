@@ -21,6 +21,8 @@ Choose an existing creator, collection or tag from the suggestions, or type a ne
 
 These choices apply to every model in the batch, including models extracted from ZIP files. Upload separate batches if models have different creators. A selected creator overrides the designer from a 3MF or model site. Leave **Creator** blank to keep the imported attribution. Tags and collections are added to the model’s existing ones.
 
+If the first successful scan finds no model in a ZIP (for example, it contains only images), PrintBench discards those choices. Files added later won’t inherit them. If a scan fails or stops early, PrintBench keeps the choices for a retry for up to 24 hours after storage finishes.
+
 ### What makes uploads robust
 
 - **Resumable.** Uploads use the [tus](https://tus.io) protocol, in small chunks, so a dropped connection loses very little and picks up where it left off. There is an 8 GB cap per file.
