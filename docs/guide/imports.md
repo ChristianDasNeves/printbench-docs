@@ -21,7 +21,7 @@ PrintBench detects the provider from the URL and follows the background import. 
 
 An import brings in the title, creator, description, tags, licence, cover image, a source link and the supported STL / 3MF / OBJ / PLY files. Downloaded files go into a dedicated model folder and are indexed through the normal scanner. Where the library allows sidecar writes, details and source links are also written to a [sidecar](/concepts/sidecars).
 
-To change details on a previously imported model, edit it on its model page. Repeating the same link with empty fields follows the existing import; failed imports can be retried. **Files in an existing model are never overwritten** by an import.
+To change details on a previously imported model, edit it on its model page. Repeating the same link with empty fields follows the existing import. If an import fails after saving the model, retrying with tags or collections adds them to the saved details. If the creator differs, clear **Creator** before retrying and change it on the model page afterward. **Files in an existing model are never overwritten** by an import.
 
 ## Use the browser clipper
 
