@@ -29,7 +29,7 @@ A desktop slicer fetches the link as a separate application, with none of your b
 
 ## Send to a printer
 
-**Send** appears on **sliced** files, `gcode`, `bgcode`, `sl1`, `ctb` and `3mf`, once an admin has added a printer. Choose the printer; PrintBench uploads the file, with an optional **start on arrival**.
+**Send** appears on **sliced** files, `gcode`, `bgcode`, `sl1`, `ctb` and `3mf`, once an admin has added a printer with an address. Choose the printer; PrintBench uploads the file, with an optional **start on arrival**.
 
 Supported printer software:
 
@@ -39,7 +39,7 @@ Supported printer software:
 | **Moonraker** | Klipper with Fluidd or Mainsail. |
 | **PrusaLink** | Prusa MK4, XL, Mini.             |
 
-Admins add and test printers under **Manage → Printers**. See [Printers](/admin/printers). Sending needs the **member** role.
+Printers that are listed without an address aren't offered here. Admins add and test printers under **Manage → Printers**. See [Printers](/admin/printers). Sending needs the **member** role.
 
 ### Bambu printers
 
