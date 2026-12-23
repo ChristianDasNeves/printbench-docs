@@ -14,7 +14,7 @@ On any model page, open **Print history** and add an entry. Every field is optio
 | --------------------------------------- | ----------------------------------------------------------------------------------------------------- |
 | **Outcome**                             | Success, failed, partial, or _Still printing_.                                                        |
 | **File printed**                        | Pick which file. For a `.gcode` file, this **fills the settings in** for you by reading its metadata. |
-| **Printer**                             | e.g. _Bambu P1S_.                                                                                     |
+| **Printer**                             | One of [your printers](/admin/printers), or any other name.                                           |
 | **Material**                            | e.g. _PLA_.                                                                                           |
 | **Filament colour**                     | Optional colour swatch (hex).                                                                         |
 | **Layer height / Nozzle / Nozzle type** | Millimetres, and the nozzle kind.                                                                     |
@@ -60,6 +60,8 @@ Pictures that nobody attaches to a print are deleted after 14 days, unless an ad
 | **Failures**       | Failed and partial prints. |
 | **Still printing** | Prints in progress.        |
 
+To see one printer's prints, select its count of logged prints on the [Printers](/admin/printers) page (admin only).
+
 Search also has a **Never printed** facet, to find models you own but haven't tried. See [Search & Filters](/guide/search).
 
 ## Success rates
@@ -72,7 +74,7 @@ A print entry has its own **notes** field, for the settings and observations tha
 
 ## From the print queue
 
-Marking a **linked** [print queue](/guide/print-queue) request as _printed_ records an entry in the history automatically, so a model printed off the back of a request doesn't go on reporting "never printed". Reopening the request withdraws that entry again, unless somebody has since rated or weighed it, in which case it has been adopted as a real record and is left alone. A request with no model linked logs nothing.
+Marking a **linked** [print queue](/guide/print-queue) request as _printed_ records an entry in the history automatically, so a model printed off the back of a request doesn't go on reporting "never printed". Marking it _failed_ records a failed print. Moving the request back to _pending_ withdraws the entry again, unless somebody has since rated or weighed it, in which case it has been adopted as a real record and is left alone. Moving it to _re-print_ keeps the entry. A request with no model linked logs nothing.
 
 ## Using inventory spools
 
