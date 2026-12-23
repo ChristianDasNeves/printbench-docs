@@ -92,14 +92,16 @@ A scope only lets a token try: the owner's role still decides (see [Tokens & Sco
 
 ## Queue
 
-| Method   | Path           | Scope         | What it does                                                 |
-| -------- | -------------- | ------------- | ------------------------------------------------------------ |
-| `GET`    | `/queue`       | `queue:read`  | List the print queue                                         |
-| `POST`   | `/queue`       | `queue:write` | Ask for something to be printed ¹                            |
-| `GET`    | `/queue/stats` | `queue:read`  | How many requests are in each state                          |
-| `GET`    | `/queue/{id}`  | `queue:read`  | Get a queue request                                          |
-| `PATCH`  | `/queue/{id}`  | `queue:write` | Change a queue request, move it along, or link it to a model |
-| `DELETE` | `/queue/{id}`  | `queue:write` | Remove a request from the queue                              |
+| Method   | Path                | Scope         | What it does                                                 |
+| -------- | ------------------- | ------------- | ------------------------------------------------------------ |
+| `GET`    | `/queue`            | `queue:read`  | List the print queue                                         |
+| `POST`   | `/queue`            | `queue:write` | Ask for something to be printed ¹                            |
+| `GET`    | `/queue/stats`      | `queue:read`  | How many requests are in each state                          |
+| `GET`    | `/queue/requesters` | `queue:read`  | List the people who have asked for prints                    |
+| `GET`    | `/queue/printers`   | `queue:read`  | List the printers a request can be assigned to               |
+| `GET`    | `/queue/{id}`       | `queue:read`  | Get a queue request                                          |
+| `PATCH`  | `/queue/{id}`       | `queue:write` | Change a queue request, move it along, or link it to a model |
+| `DELETE` | `/queue/{id}`       | `queue:write` | Remove a request from the queue                              |
 
 ## Prints
 
