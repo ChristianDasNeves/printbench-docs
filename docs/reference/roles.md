@@ -13,6 +13,7 @@ Authorisation lives in one place: a `can(user, action)` function used by both th
 | `like:toggle`           | Like models (private)                                                                                                                                   |   ✅   |   ✅   |  ✅   |
 | `list:manage`           | Manage your _own_ lists                                                                                                                                 |   ✅   |   ✅   |  ✅   |
 | `request:create`        | Raise [print queue](/guide/print-queue) requests                                                                                                        |   ✅   |   ✅   |  ✅   |
+| `token:manage`          | Make and revoke your own [API tokens](/api/tokens)                                                                                                      |   ✅   |   ✅   |  ✅   |
 | `model:create`          | Create models                                                                                                                                           |        |   ✅   |  ✅   |
 | `model:edit`            | Edit name, notes, creator, licence, tags; share; move                                                                                                   |        |   ✅   |  ✅   |
 | `model:delete`          | Remove from library; delete files                                                                                                                       |        |   ✅   |  ✅   |
@@ -32,7 +33,8 @@ Authorisation lives in one place: a `can(user, action)` function used by both th
 | `printhost:send`        | Send sliced files to a printer                                                                                                                          |        |   ✅   |  ✅   |
 | `printhost:view-status` | See [Bambu printer status](/guide/slicers-and-printers#following-a-bambu-print) on the Dashboard                                                        |        |   ✅   |  ✅   |
 | `library:manage`        | Add, edit, delete, schedule libraries; S3 connections; force or deep scans; restore sidecars; health page                                               |        |        |  ✅   |
-| `printhost:manage`      | Add and edit printers; connect [Bambu Cloud status](/admin/printers#bambu-cloud-status)                                                                 |        |        |  ✅   |
+| `printer:manage`        | Add, edit and remove printers in the list                                                                                                               |        |        |  ✅   |
+| `printhost:manage`      | Configure printer connections and [Bambu Cloud status](/admin/printers#bambu-cloud-status)                                                              |        |        |  ✅   |
 | `user:manage`           | Invite, create, suspend, delete, reset passwords                                                                                                        |        |        |  ✅   |
 | `settings:manage`       | [Instance settings](/admin/settings)                                                                                                                    |        |        |  ✅   |
 | `diagnostics:view`      | Audit trail, application logs and debug info                                                                                                            |        |        |  ✅   |
@@ -53,18 +55,19 @@ Admins can manage anyone's lists, notes and photos; everyone else only their own
 
 ## Where things appear
 
-| Sidebar item                    | Needs              |
-| ------------------------------- | ------------------ |
-| Filaments                       | `filament:view`    |
-| Print queue                     | `request:create`   |
-| Upload                          | `file:upload`      |
-| Libraries, Storage, Diagnostics | `library:manage`   |
-| Printers                        | `printhost:manage` |
-| People                          | `request:manage`   |
-| Users, API                      | `user:manage`      |
-| Webhooks                        | `webhook:manage`   |
-| Backup                          | `instance:backup`  |
-| System settings                 | `settings:manage`  |
+| Sidebar item                    | Needs             |
+| ------------------------------- | ----------------- |
+| Filaments                       | `filament:view`   |
+| Print queue                     | `request:create`  |
+| Upload                          | `file:upload`     |
+| Libraries, Storage, Diagnostics | `library:manage`  |
+| Printers                        | `printer:manage`  |
+| People                          | `request:manage`  |
+| API                             | `token:manage`    |
+| Users                           | `user:manage`     |
+| Webhooks                        | `webhook:manage`  |
+| Backup                          | `instance:backup` |
+| System settings                 | `settings:manage` |
 
 Account settings is in the account menu, for every signed-in user.
 

@@ -13,7 +13,7 @@ It is the same PrintBench you use in the browser: every call acts as the person 
 
 ## A first request
 
-1. In PrintBench, open **Account settings → API tokens**, name a token and choose what it may do. Copy it: it is shown once.
+1. In PrintBench, open **Manage → API**, choose **New token**, name it and choose what it may do. Copy it: it is shown once.
 2. Send it as a bearer token:
 
 ```bash

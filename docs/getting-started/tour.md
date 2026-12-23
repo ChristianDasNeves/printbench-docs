@@ -29,7 +29,7 @@ See [Tags, Creators & Collections](/guide/organising).
 
 ### Manage
 
-Members see only **People** here. Everything else is for admins.
+Admins see the whole section. Members see **People** and **API**. Viewers see **API**.
 
 | Item                | What it is                                                                                                                                                                                  |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -39,7 +39,7 @@ Members see only **People** here. Everything else is for admins.
 | **Diagnostics**     | Library health, the audit trail, application logs and debug info. See [Library Health](/admin/health).                                                                                      |
 | **People**          | Everyone who asks for prints. See [Managing people](/guide/print-queue#managing-people).                                                                                                    |
 | **Users**           | Invitations, roles, password resets. See [Users & Roles](/admin/users).                                                                                                                     |
-| **API**             | Every API token on the instance. See [Tokens & Scopes](/api/tokens#for-admins).                                                                                                             |
+| **API**             | Make and revoke your API tokens. Admins can also see and revoke other users' tokens. See [Tokens & Scopes](/api/tokens).                                                                    |
 | **Webhooks**        | Send events to other services. See [Webhooks](/api/webhooks).                                                                                                                               |
 | **Backup**          | Download, schedule and restore backups. See [Backups & Restore](/deploy/backups).                                                                                                           |
 | **System settings** | Instance-wide options. See [Instance Settings](/admin/settings).                                                                                                                            |
