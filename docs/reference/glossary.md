@@ -38,7 +38,7 @@
 
 **Print host**. A network printer (OctoPrint, Moonraker or PrusaLink) that sliced files can be sent to.
 
-**Print request**. An entry in the print queue.
+**Print request**. An entry in the print queue, with its own reference such as `PB-001`.
 
 **Prune**. See _archive sweep_.
 

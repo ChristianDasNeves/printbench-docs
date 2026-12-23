@@ -11,7 +11,7 @@ The sidebar is the map of the app. What you see depends on your [role](/referenc
 | **Dashboard**   | Everyone           | Waiting-to-print requests, recently added models and latest prints. Members and admins also see any [monitored Bambu printers](/guide/slicers-and-printers#following-a-bambu-print), with a [camera picture](/guide/slicers-and-printers#camera-pictures) if one is linked. |
 | **Search**      | Everyone           | Full-text search with filters. See [Search & Filters](/guide/search).                                                                                                                                                                                                       |
 | **Models**      | Everyone           | Every model in the library, as a grid.                                                                                                                                                                                                                                      |
-| **Print queue** | Everyone           | Things people have asked you to print, with a pill counting those still to print. See [Print Queue](/guide/print-queue).                                                                                                                                                    |
+| **Print queue** | Everyone           | Things people have asked you to print, each with a reference, a status and a printer. A pill counts those still to print. See [Print Queue](/guide/print-queue).                                                                                                            |
 | **Upload**      | Members and admins | Drag in files, or import from a model site. See [Uploading](/guide/uploading).                                                                                                                                                                                              |
 
 ### Browse
@@ -29,7 +29,7 @@ See [Tags, Creators & Collections](/guide/organising).
 
 ### Manage
 
-Only admins see this section.
+Members see only **People** here. Everything else is for admins.
 
 | Item                | What it is                                                                                                                                            |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -37,6 +37,7 @@ Only admins see this section.
 | **Storage**         | S3 connections shared by libraries. See [Storage](/admin/storage).                                                                                    |
 | **Printers**        | Connect OctoPrint, Moonraker or PrusaLink, Bambu Cloud status, or Blink cameras. See [Printers](/admin/printers) and [Blink Cameras](/admin/cameras). |
 | **Diagnostics**     | Library health, the audit trail, application logs and debug info. See [Library Health](/admin/health).                                                |
+| **People**          | Everyone who asks for prints. See [Managing people](/guide/print-queue#managing-people).                                                              |
 | **Users**           | Invitations, roles, password resets. See [Users & Roles](/admin/users).                                                                               |
 | **API**             | Every API token on the instance. See [Tokens & Scopes](/api/tokens#for-admins).                                                                       |
 | **Webhooks**        | Send events to other services. See [Webhooks](/api/webhooks).                                                                                         |
